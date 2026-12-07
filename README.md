@@ -15,3 +15,5 @@
 - [Carta pra minha princesa ✉️](https://theocharopoulosrocha.github.io/A-nossa-galaxia/carta.html)
 - [O Fio do Niko 🧶](https://theocharopoulosrocha.github.io/A-nossa-galaxia/um-mes.html)
 - [O nosso “sim” 💍](https://theocharopoulosrocha.github.io/A-nossa-galaxia/o-nosso-sim.html)
+- [Até você 💗](https://theocharopoulosrocha.github.io/A-nossa-galaxia/ate-voce.html)
+- [Um Presente de Aniversário 🎂](https://theocharopoulosrocha.github.io/A-nossa-galaxia/aniversario.html)
